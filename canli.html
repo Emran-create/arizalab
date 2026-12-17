@@ -81,7 +81,7 @@
       const dugum = document.getElementById("dugum").value.trim();
       const adres = (typeof adresYap === "function")
         ? await adresYap(dugum)                       // ag.js varsa (Bölüm B'den sonra) jetonu o ekler
-        : `${AYAR.DB_URL}/${dugum}.json`;
+        : `${AYARLAR.DB_URL}/${dugum}.json`;
       kaynak = new EventSource(adres);
       document.getElementById("durum").textContent = "Bağlanıyor: /" + dugum;
 
